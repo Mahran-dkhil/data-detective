@@ -1,0 +1,7 @@
+transaction_id,categorie,montant,date_operation,statut
+TRX-001,Vente Logiciel,1500.0,2026-11-01,VALIDE
+TRX-002,Abonnement Cloud,450.0,2026-11-02,VALIDE
+TRX-003,Consulting IA,3200.0,2026-11-03,VALIDE
+TRX-004,Formation Dev,1200.0,2026-11-04,VALIDE
+TRX-005,Maintenance,800.0,2026-11-05,VALIDE
+TRX-006,Licence Annuelle,2400.0,2026-11-06,VALIDE

@@ -1,0 +1,5 @@
+{
+  "buildCommand": "npx vite build --config vite.detective.config.js",
+  "outputDirectory": "dist-detective",
+  "rewrites": [{ "source": "/", "destination": "/detective.html" }]
+}

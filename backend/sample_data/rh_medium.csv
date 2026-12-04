@@ -1,0 +1,9 @@
+matricule,nom,age,salaire,date_embauche,email
+EMP01,Mahran Dkhil,23,2200,2026-01-15,mahran@tekup.tn
+EMP02,Mohamed Bayouli,24,2300,2026-02-01,mohamed@tekup.tn
+EMP03,Sami Ben Ali,145,1800,2026-03-10,sami@mail.com
+EMP04,Ines Trabelsi,28,,2026-04-12,ines_trabelsi_invalid
+EMP05,Walid Gharbi,32,2600,2026-05-20,walid@mail.com
+EMP05,Walid Gharbi,32,2600,2026-05-20,walid@mail.com
+EMP06,Meriem Khelifi,26,2100,2026-06-01,
+EMP07,Oussama Jaziri,30,2500,2026-07-15,oussama@mail.com

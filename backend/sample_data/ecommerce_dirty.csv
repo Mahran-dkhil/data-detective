@@ -1,0 +1,12 @@
+id,produit,quantite,prix_unitaire,date_commande,date_livraison,email_client
+101,PC Portable,1,2400.0,2026-11-10,2026-11-12,ali@gmail.com
+102,Souris Gamer,2,85.0,2026-11-11,2026-11-13,sara@yahoo.fr
+102,Souris Gamer,2,85.0,2026-11-11,2026-11-13,sara@yahoo.fr
+103,Clavier Mecanique,-3,150.0,2026-11-12,2026-11-14,mohamed@outlook.com
+104,Ecran 27 Pouces,1,-650.0,2026-11-14,2026-11-10,hedi.gmail.com
+105,Casque Audio,1,120.0,2026-11-15,2026-11-16,
+106,Chaise Bureau,1,95000.0,2026-11-16,2026-11-18,nour@gmail.com
+107,Webcam HD,2,110.0,2026-11-17,2026-11-15,karim@entreprise.tn
+108,Tapis Souris,,35.0,2026-11-18,2026-11-19,amel@gmail.com
+109,Disque SSD 1To,1,280.0,2026-11-19,2026-11-21,yassine@gmail.com
+110,Microphone USB,1,190.0,2026-11-20,2026-11-22,fatma@gmail.com
